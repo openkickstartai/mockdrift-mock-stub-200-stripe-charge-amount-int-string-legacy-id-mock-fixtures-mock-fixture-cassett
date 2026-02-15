@@ -1,0 +1,1 @@
+# mockdrift-mock-stub-200-stripe-charge-amount-int-string-legacy-id-mock-fixtures-mock-fixture-cassett
